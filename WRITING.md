@@ -17,11 +17,11 @@ These rules govern every committed or published natural text (comments, docstrin
 
 ### 讲正面事实，不此地无银
 
-一些 AI 习惯在每句话中否定一个没人提过的观点（「不是 X，而是 Y」、「编写验证，不自己猜」）。这种二元对立不仅增加阅读负担，而且带有傲慢的说教味。
+一些 AI 习惯在每句话中否定一个没人提过的观点（“不是 X，而是 Y”、“编写验证，不自己猜”）。这种二元对立不仅增加阅读负担，而且带有傲慢的说教味。
 
 * 除非相反的误解可以预见，否则禁止使用否定先行的句式。
-* 「not X but Y」「without X」「instead of X」「needs no X」「..., no guessing」这类否定，如果指向当前版本里没有、读者也没见过的东西，比如一个被否决的方案，就删掉，只写肯定的那一半。叙述改动的文本不受这一条约束。
-* 否定的事实直接否定它的动词或主语，条件也写成肯定式。「is never given」「differed in none」这类写法把否定放在别处，读者要在脑中倒转一遍才能读懂。no 作为数量词修饰表示数量或存在的名词时（「adds no evidence」「has no gate」），读者不需要倒转，可以保留。否定一个动作时，否定它的动词（「does not open a pull request」）。
+* “not X but Y”“without X”“instead of X”“needs no X”“..., no guessing”这类否定，如果指向当前版本里没有、读者也没见过的东西，比如一个被否决的方案，就删掉，只写肯定的那一半。叙述改动的文本不受这一条约束。
+* 否定的事实直接否定它的动词或主语，条件也写成肯定式。“is never given”“differed in none”这类写法把否定放在别处，读者要在脑中倒转一遍才能读懂。no 作为数量词修饰表示数量或存在的名词时（“adds no evidence”“has no gate”），读者不需要倒转，可以保留。否定一个动作时，否定它的动词（“does not open a pull request”）。
 
 | 错误写法 | 正确写法 |
 |---|---|
@@ -34,13 +34,13 @@ These rules govern every committed or published natural text (comments, docstrin
 
 ### 用具体物理动作，禁止空泛黑话
 
-一些 AI 往往用模糊的隐喻（`load-bearing`、`surface`、`gated`、`seam`、`wiring`、`prose` 等）来掩盖具体的逻辑和过程，还会产生荒谬的拟人化（程序「回答」、文件「说」、账本「承载」），也会用「那个……的东西」这类空泛指代绕开具体的名称。
+一些 AI 往往用模糊的隐喻（`load-bearing`、`surface`、`gated`、`seam`、`wiring`、`prose` 等）来掩盖具体的逻辑和过程，还会产生荒谬的拟人化（程序“回答”、文件“说”、账本“承载”），也会用“那个……的东西”这类空泛指代绕开具体的名称。
 
 * 用完整、具体的名称和操作代替模糊的隐喻。尽可能使用语境中已有或读者已经知道的术语。
-* 指代落到实处：把「那个……的东西」这类空泛指代还原成具体的名称。「nothing」「anything」不作主语。能直接写出具体对象时，不写「something」加定语。展开 `approval-gated`、`load-bearing` 这类复合修饰词，说清什么依赖什么、先后顺序如何。
+* 指代落到实处：把“那个……的东西”这类空泛指代还原成具体的名称。“nothing”“anything”不作主语。能直接写出具体对象时，不写“something”加定语。展开 `approval-gated`、`load-bearing` 这类复合修饰词，说清什么依赖什么、先后顺序如何。
 * 一段文字提到的每个值、名称、对象、术语或概念，如果语境中尚不存在，就在首次出现时解释清楚，之后写法和定义保持一致。
-* 用「is」「has」，不用「serves as」「features」「boasts」。动词前不加「then」。「name」作动词时只表示起名或叫某个名字，其他关系写出具体的动词。
-* 重要性靠事实体现：删掉「crucial」「pivotal」「testament」「landscape」这类词，用测量结果或出处代替表示重要的形容词。
+* 用“is”“has”，不用“serves as”“features”“boasts”。动词前不加“then”。“name”作动词时只表示起名或叫某个名字，其他关系写出具体的动词。
+* 重要性靠事实体现：删掉“crucial”“pivotal”“testament”“landscape”这类词，用测量结果或出处代替表示重要的形容词。
 
 | 错误写法 | 正确写法 |
 |---|---|
@@ -67,9 +67,9 @@ These rules govern every committed or published natural text (comments, docstrin
 受英文长复合句和修饰语后置影响，直译进中文会形成长定语堆叠，或者把几个动词用顿号硬串在一起。
 
 * 写明主语：清晰说明是谁在发起动作（程序、文件、用户还是对账单）。
-* 动宾自然搭配：检查动词和宾语是否符合中文习惯（「在配置末尾追加一段」，不是「追加一个表」）。同一个英文动词在不同宾语下对应不同的中文动词，禁止机械套用单一译词。
-* 拆分长定语：将「……的……的……」从属性从句拆成独立的自然短句。
-* 术语用原名：代码或文档里的技术概念、术语和标识符，只有存在普适、自然的译名时才翻译（「缓存」「数据库」）。否则直接写它在代码或文档里的原名，必要时补充解释，禁止生造译名。
+* 动宾自然搭配：检查动词和宾语是否符合中文习惯（“在配置末尾追加一段”，不是“追加一个表”）。同一个英文动词在不同宾语下对应不同的中文动词，禁止机械套用单一译词。
+* 拆分长定语：将“……的……的……”从属性从句拆成独立的自然短句。
+* 术语用原名：代码或文档里的技术概念、术语和标识符，只有存在普适、自然的译名时才翻译（“缓存”“数据库”）。否则直接写它在代码或文档里的原名，必要时补充解释，禁止生造译名。
 
 | 错误写法 | 正确写法 |
 |---|---|
@@ -82,7 +82,7 @@ These rules govern every committed or published natural text (comments, docstrin
 一些 AI 常犯的错误是把三句话强行压缩成一个充满抽象名词和生硬搭配的复合句（把晦涩当成深刻）。
 
 * 内容和可读性比长度更重要。在压缩长度前，先考虑句子是否准确、完整、清晰。需要解释完整因果的事情，就用大白话如实展开写完，不要为了压缩字数而改用生僻缩略词。宁可让回答冗长，也不要让读者必须费力去理解。
-* 删掉每一个去掉以后不损失意思的词、短语、限定语和句子。禁用与具体语义无关的「any」「some」等限定。读者已经知道的定语、补语、泛称不再重复。
+* 删掉每一个去掉以后不损失意思的词、短语、限定语和句子。禁用与具体语义无关的“any”“some”等限定。读者已经知道的定语、补语、泛称不再重复。
 * 用定语从句或名词性从句描述一个对象之前，先考虑将其换成直白的名称、形容词、分词或介词短语。从句带有情态动词、状语等无法被替代的信息时，保留从句。
 * 禁用破折号（——）：用逗号、句号、冒号代替，或者重组句子。
 * 每个论断照字面写。把论断压进抽象名词或隐喻、把后果留给读者去想的格言，改写成字面的论断。
@@ -101,10 +101,10 @@ These rules govern every committed or published natural text (comments, docstrin
 
 ### 动作用动词叙述，标题用名词短语
 
-一些 AI 习惯把动作压成一个名词，并为此滥用名词性从句（「What Claude Code answers is markdown」、「Where each session is is written to state.json」）。把从句换成名词短语（「Claude Code's own answer is markdown」）只是同一习惯的另一种表现。
+一些 AI 习惯把动作压成一个名词，并为此滥用名词性从句（“What Claude Code answers is markdown”、“Where each session is is written to state.json”）。把从句换成名词短语（“Claude Code's own answer is markdown”）只是同一习惯的另一种表现。
 
-* 叙述一个动作时，由做这个动作的程序、文件或人当主语，用动词说出这个动作。不要把动作包成名词性从句或名词短语，再用「is」「是」接上。
-* 小标题是话题，用名词短语写（「Chat messages」），不用 What、Why、When 开头的从句。提交摘要用祈使句的动词开头，宾语写成具体的名词（「trim the README to the facts the code cannot show」），不写成从句（「to what the code cannot tell」）。
+* 叙述一个动作时，由做这个动作的程序、文件或人当主语，用动词说出这个动作。不要把动作包成名词性从句或名词短语，再用“is”“是”接上。
+* 小标题是话题，用名词短语写（“Chat messages”），不用 What、Why、When 开头的从句。提交摘要用祈使句的动词开头，宾语写成具体的名词（“trim the README to the facts the code cannot show”），不写成从句（“to what the code cannot tell”）。
 
 | 错误写法 | 正确写法 |
 |---|---|
@@ -116,7 +116,7 @@ These rules govern every committed or published natural text (comments, docstrin
 
 ### 情态照实写，不压成一般现在时
 
-一些 AI 习惯删掉情态动词，把「通常」「可能」「可以」「应该」「需要」「必须」都写成一般现在时的陈述句。句子显得更笃定，读者却分不清这是总会发生的事实、偶尔发生的情况，还是需要自己去做的事。
+一些 AI 习惯删掉情态动词，把“通常”“可能”“可以”“应该”“需要”“必须”都写成一般现在时的陈述句。句子显得更笃定，读者却分不清这是总会发生的事实、偶尔发生的情况，还是需要自己去做的事。
 
 * 一般现在时表示一件事每次都成立。写完一句一般现在时的句子，加上 always 再读一遍。如果加上以后句子不成立，就换成相应的情态词（usually、can、may、should、need、must），让读者知道这件事成立的程度。
 * never 只表示频率，说的是一件事从未发生。说明一件事做不到时，写 cannot。
@@ -133,7 +133,7 @@ These rules govern every committed or published natural text (comments, docstrin
 
 一些 AI 的表达常常只堆砌技术上完全准确的事实，却不去陈述这些事实对读者意味着什么。读者读到了没头没尾的事实，却不知道自己该做什么。
 
-* 写完一句陈述事实的句子，把自己当成读者问一句「so what?」，也就是读者读完它要做什么，或者要改变哪个预期。答案不在上下文里时，把它写进句子。事实与预期相反，就写成让步（「even when」「although」）。读者需要因此动手，就写出后果和该做的事。问不出答案的句子读者不需要，删掉。
+* 写完一句陈述事实的句子，把自己当成读者问一句“so what?”，也就是读者读完它要做什么，或者要改变哪个预期。答案不在上下文里时，把它写进句子。事实与预期相反，就写成让步（“even when”“although”）。读者需要因此动手，就写出后果和该做的事。问不出答案的句子读者不需要，删掉。
 
 | 错误写法 | 正确写法 |
 |---|---|
@@ -142,6 +142,6 @@ These rules govern every committed or published natural text (comments, docstrin
 
 ### 句子写完整，格式不装饰
 
-* 用正常语序写完整的句子。每一句都承接上一句，读者需要自己推断两句的关系时，用「since」「so」「however」「for example」这类连接词把关系写出来。新话题先交代再展开。
-* 冒号后面只接列表、表格、图、公式或标签后的正文。引出解释时用「since」「which」「and」这类连词，或者另起一句，不用分号。
-* 不用装饰性标记：不写加粗标签式的列表（「**Performance:** improved ...」），不用 emoji，不机械加粗。强调靠内容和结构，不靠格式。
+* 用正常语序写完整的句子。每一句都承接上一句，读者需要自己推断两句的关系时，用“since”“so”“however”“for example”这类连接词把关系写出来。新话题先交代再展开。
+* 冒号后面只接列表、表格、图、公式或标签后的正文。引出解释时用“since”“which”“and”这类连词，或者另起一句，不用分号。
+* 不用装饰性标记：不写加粗标签式的列表（“**Performance:** improved ...”），不用 emoji，不机械加粗。强调靠内容和结构，不靠格式。
